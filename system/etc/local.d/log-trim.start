@@ -1,0 +1,8 @@
+#!/bin/sh
+# Keep syslog-ng logs small: if a log exceeds 10 MB, keep its last 5 MB.
+for f in /var/log/kernel.log /var/log/errors.log; do
+  [ -f "$f" ] || continue
+  if [ "$(stat -c %s "$f")" -gt 10485760 ]; then
+    tail -c 5242880 "$f" > "$f.tmp" && cat "$f.tmp" > "$f" && rm -f "$f.tmp"
+  fi
+done

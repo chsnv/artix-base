@@ -35,19 +35,18 @@ kwin4_effect_geometry_changeEnabled=true
 slideEnabled=false
 
 [Script-krohnkite]
-floatingClass=kalk,thonny,sticky-notes,localsend,virtualbox,audacious,zen-browser\n
-floatingTitle=kalk,thonny,sticky-notes,localsend,virtualbox,audacious,zen-browser\n
-ignoreActivity=kalk,thonny,sticky-notes,localsend,virtualbox,audacious,zen-browser\n
-ignoreClass=krunner,yakuake,spectacle,kded5,xwaylandvideobridge,plasmashell,ksplashqml,org.kde.plasmashell,org.kde.polkit-kde-authentication-agent-1,org.kde.kruler,kruler,kwin_wayland,ksmserver-logout-greeter,kalk,thonny,sticky-notes,localsend,virtualbox,audacious,zen-browser\n
-ignoreScreen=kalk,thonny,sticky-notes,localsend,virtualbox,audacious,zen-browser\n
-ignoreVDesktop=kalk,thonny,sticky-notes,localsend,virtualbox,audacious,zen-browser\n
+ignoreActivity=
+ignoreClass=krunner,yakuake,spectacle,kded5,xwaylandvideobridge,plasmashell,ksplashqml,org.kde.plasmashell,org.kde.polkit-kde-authentication-agent-1,org.kde.kruler,kruler,kwin_wayland,ksmserver-logout-greeter,[kalk],[thonny],[sticky-notes],[localsend],[virtualbox],[audacious],[zen],[rufus]
+ignoreScreen=
+ignoreVDesktop=
+matchResourceName=true
 noTileBorder=true
 screenGapBetween=5
 screenGapBottom=5
 screenGapLeft=5
 screenGapRight=5
 screenGapTop=5
-tilingClass=kalk,thonny,sticky-notes,localsend,virtualbox,audacious,zen-browser\n
+tilingClass=
 
 [Tiling][0316064a-1aab-4dfd-a1c4-332fb162f54b][04d918bc-a57e-4898-ad43-b28d2eb1bd91]
 padding=3
@@ -130,6 +129,10 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][a4ac0099-4bdd-44c6-b248-589e2c213ce8][5e379f5a-0a01-47f3-875b-79f994be7b7b]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][a4ac0099-4bdd-44c6-b248-589e2c213ce8][65d91d8f-223b-4d40-8fd0-f21783cc1428]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
@@ -197,6 +200,10 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][e8cbdf4e-7951-4b78-b767-7984fdc4042d][5e379f5a-0a01-47f3-875b-79f994be7b7b]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][e8cbdf4e-7951-4b78-b767-7984fdc4042d][65d91d8f-223b-4d40-8fd0-f21783cc1428]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
@@ -215,3 +222,9 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 
 [Xwayland]
 Scale=1
+
+[org.kde.kdecoration2]
+BorderSize=Normal
+BorderSizeAuto=false
+ButtonsOnLeft=MFSE
+ButtonsOnRight=HIAX

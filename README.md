@@ -10,6 +10,7 @@ btrfs `@`/`@home`/`@var` · linux-zen + linux-lts · UEFI GRUB · KDE Plasma · 
 | 3 · AUR | `src/aur.sh` | `yay` + `packages/aur.txt` |
 | 4 · dotfiles | `src/dotfiles.sh` | zsh + KDE config (secrets scrubbed) |
 | 5 · snapshots | `src/snapshots.sh` | snapper + snap-pac + grub-btrfs |
+| 6 · system | `src/system.sh` | zram swap · battery limit 70–80% · kernel/error logs · modprobe/sysctl |
 
 ## 1 — base (Artix live ISO)
 
@@ -50,6 +51,7 @@ cd artix-base
 ./src/aur.sh               # yay + AUR packages
 ./src/dotfiles.sh restore  # zsh + KDE config
 ./src/snapshots.sh         # snapper + grub-btrfs
+./src/system.sh            # zram, battery limit, logs, /etc tweaks
 ```
 
 - Missing desktop packages → enable `artix-archlinux-support` + `[lib32]` in `/etc/pacman.conf`.
@@ -61,5 +63,18 @@ cd artix-base
 From the real machine: `kde.txt` (`pacman -Qqen`), `aur.txt` (`-Qqem`),
 `services-openrc.txt` (enabled services), `dotfiles.list` (tracked configs).
 i3: `i3.txt` + `config/i3` + `config/polybar` (custom, vendored).
+
+## System tweaks (`system/etc/`)
+
+Copied into `/etc` by `src/system.sh`:
+
+- **zram** — `conf.d/zramen` (50% RAM, zstd) + `local.d/zswap-off.start`. Swap lives in RAM, nothing is written to the SSD.
+- **Battery** — `modules-load.d/huawei_wmi.conf` + `local.d/battery-limit.start`: charge stops at 80%, restarts below 70%. Huawei laptops only.
+- **Logs** — syslog-ng writes `/var/log/kernel.log` and `/var/log/errors.log` (root-readable); `local.d/log-trim.start` keeps each under 10 MB.
+- **modprobe / sysctl** — Intel Wi-Fi stability (`iwlwifi`, `iwlmvm`), i915 PSR/DC off (screen flicker fix, costs some battery), `cfg80211` region AZ, kernel hardening.
+
+⚠ `huawei_wmi`, `i915` and `iwlwifi` files target this laptop (Huawei MCLF-XX, Intel Wi-Fi) — remove them on other hardware.
+Kernel command line (`/etc/default/grub`, not automated):
+`loglevel=3 quiet notsimplefb mem_sleep_default=s2idle iwlwifi.power_save=0 iwlmvm.power_scheme=1`
 
 MIT © 2025 Cosqun Hesenov

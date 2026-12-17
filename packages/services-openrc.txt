@@ -1,10 +1,10 @@
 bluetoothd
-cupsd
-mariadb
-postgresql
+chrony
+libvirtd
 power-profiles-daemon
 sddm
 syslog-ng
 tailscaled
 ufw
 virtlogd
+zramen

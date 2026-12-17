@@ -22,6 +22,17 @@ VAL='ghp_[A-Za-z0-9]{20,}|gho_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|xox[
 scrub() {  # redact secret assignments and token-like values, in place
 	sed -i -E "s#^([[:space:]]*(export[[:space:]]+)?[A-Za-z0-9_]*${NAME}[A-Za-z0-9_]*=).*#\1REDACTED#I" "$1"
 	sed -i -E "s#(${VAL})#REDACTED#g" "$1"
+	# LAN addresses (rdp/ssh aliases) — 192.168.x.x / 10.x.x.x / 172.16-31.x.x
+	sed -i -E 's#\b(192\.168|10\.[0-9]{1,3}|172\.(1[6-9]|2[0-9]|3[01]))\.[0-9]{1,3}\.[0-9]{1,3}\b#PRIVATE_IP#g' "$1"
+}
+
+privacy() {  # drop per-machine personal state (desktop file names, last paths)
+	case "$2" in
+		.config/plasma-org.kde.plasma.desktop-appletsrc)
+			sed -i -E '/^(positions|changedPositions|screenMapping)=/d' "$1" ;;
+		.config/spectaclerc)
+			sed -i -E '/^lastImageSave(As)?Location=/d' "$1" ;;
+	esac
 }
 
 capture() {
@@ -42,6 +53,7 @@ capture() {
 		dest="$STORE/$rel"
 		mkdir -p "$(dirname "$dest")"
 		cp -a "$src" "$dest"
+		privacy "$dest" "$rel"
 		case "$rel" in
 			.zshrc|.bashrc|.bash_profile|.profile|.zshenv|.zprofile|.gitconfig) scrub "$dest" ;;
 		esac

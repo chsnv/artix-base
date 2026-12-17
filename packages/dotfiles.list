@@ -8,7 +8,6 @@
 .bash_profile
 .bash_logout
 .gitconfig
-.fonts.conf
 .gtkrc-2.0
 
 # --- KDE Plasma (curated, no device certs / wallet) ---
@@ -33,3 +32,9 @@
 .config/powerdevilrc
 .config/powermanagementprofilesrc
 .config/Trolltech.conf
+.config/krunnerrc
+.config/spectaclerc
+.config/ktrashrc
+.config/baloofilerc
+.config/kded5rc
+.config/systemsettingsrc

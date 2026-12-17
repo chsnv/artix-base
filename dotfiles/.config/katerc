@@ -29,6 +29,8 @@ Recent File List Entry Count=10
 Restore Window Configuration=true
 SDI Mode=false
 Save Meta Infos=true
+Session Manager Sort Column=0
+Session Manager Sort Order=0
 Show Full Path in Title=false
 Show Menu Bar=true
 Show Status Bar=true
@@ -56,8 +58,8 @@ RunPrefix=
 SetEditor=false
 
 [MainWindow]
-1920x1200 screen: Height=1159
-1920x1200 screen: Width=953
+1920x1200 screen: Height=1157
+1920x1200 screen: Width=1910
 
 [Notification Messages]
 ApplicationLanguageChangedWarning=false
