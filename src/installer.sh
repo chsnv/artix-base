@@ -1,7 +1,14 @@
 #!/bin/sh -e
 #
 # artix-base — Phase 1: disk layout + base system.
-# Copyright (c) 2025 Cosqun Hesenov.  MIT licensed (see LICENSE).
+# Copyright (c) 2022 Maxwell Anderson (artix-installer, github.com/Zaechus/artix-installer)
+# Copyright (c) 2025-2026 Cosqun Hesenov
+#
+# This program is free software: you can redistribute it and/or modify it
+# under the terms of the GNU General Public License as published by the Free
+# Software Foundation, either version 3 of the License, or (at your option)
+# any later version. See LICENSES/GPL-3.0.txt.
+# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # btrfs layout:  @ / @home / @var   (+ @swap when swap requested)
 # mount opts, ESP size are the tunables just below.

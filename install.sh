@@ -1,7 +1,14 @@
 #!/bin/sh -e
 #
 # artix-base — Phase 1 front-end: gather parameters, then partition + configure.
-# Copyright (c) 2025 Cosqun Hesenov.  MIT licensed (see LICENSE).
+# Copyright (c) 2022 Maxwell Anderson (artix-installer, github.com/Zaechus/artix-installer)
+# Copyright (c) 2025-2026 Cosqun Hesenov
+#
+# This program is free software: you can redistribute it and/or modify it
+# under the terms of the GNU General Public License as published by the Free
+# Software Foundation, either version 3 of the License, or (at your option)
+# any later version. See LICENSES/GPL-3.0.txt.
+# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Run from the Artix live ISO as the live user (uses sudo internally).
 
@@ -29,7 +36,7 @@ ask_secret() {  # ask_secret "label"  -> echoes a confirmed password (no echo)
 
 [ -d /sys/firmware/efi ] || die "UEFI rejimi tapılmadı. Dayanıldı."
 
-INIT=$(ask "Init sistemi (openrc/dinit)" "openrc")
+INIT=openrc   # Phases 2–6 (services, zram, logs, snapshots) are OpenRC-only
 
 LANGCODE=$(ask "Locale (en_US, az_AZ, ...)" "en_US")
 case "$LANGCODE" in
@@ -78,4 +85,4 @@ sudo INIT="$INIT" P2="$P2" FS="$FS" CRYPT="$CRYPT" CRYPTPASS="$CRYPTPASS" \
 	artix-chroot /mnt sh -ec 'sh /root/iamchroot.sh; rm -f /root/iamchroot.sh'
 
 printf '\n\033[32mFaza 1 bitdi.\033[0m  poweroff → ISO-nu çıxart → sistemə aç.\n'
-printf 'Sonra Faza 2 üçün: cd artix-base && ./src/desktop.sh\n'
+printf 'Sonra Faza 2 üçün: cd artix-base && ./src/kde.sh   (və ya ./src/i3wm.sh)\n'
