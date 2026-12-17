@@ -8,5 +8,5 @@ ScrollMethod=4
 
 [Mouse]
 X11LibInputXAccelProfileFlat=true
-cursorSize=36
-cursorTheme=capitaine-cursors-light
+cursorSize=32
+cursorTheme=macOS-White

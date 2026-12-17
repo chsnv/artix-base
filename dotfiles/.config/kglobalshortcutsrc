@@ -14,9 +14,9 @@ _k_friendly_name=Klaviatura qatı dəyişdiricisi
 E6BC99664DC13C9CE92770F5C3EF4519-Ctrl+Alt+Space=Ctrl+Alt+Space,Ctrl+Alt+Space,Claude shortcut: Ctrl+Alt+Space
 _k_friendly_name=Claude
 
-[kaccess]
-Toggle Screen Reader On and Off=Meta+Alt+S,Meta+Alt+S,Ekranı oxumaq funksiyasını işə salmaq/söndürmək
-_k_friendly_name=Xüsusi imkanlar
+[com.anthropic.Claude]
+46870A4414B363173DD7715D43E25CAB-Ctrl+Alt+Space=Ctrl+Alt+Space,Ctrl+Alt+Space,Claude shortcut: Ctrl+Alt+Space
+_k_friendly_name=Claude
 
 [kmix]
 _k_friendly_name=Audio Volume
@@ -54,11 +54,12 @@ ExposeClassCurrentDesktop=none,none,"Pəncərələrə baxış"ı aktiv edin və 
 Grid View=Meta+G,Meta+G,Toggle Grid View
 Increase Opacity=none,none,Increase Opacity of Active Window by 5%
 Kill Window=Meta+Ctrl+Esc,Meta+Ctrl+Esc,Pəncərəni Ləğv etmək
-KrohnkiteBTreeLayout=none,none,Krohnkite: BTree Layout
-KrohnkiteColumnsLayout=none,none,Krohnkite: Columns Layout
+KrohnkiteBTreeLayout=none,none,Krohnkite: Select Layout - BTree
+KrohnkiteCascadeLayout=none,none,Krohnkite: Select Layout - Cascade
+KrohnkiteColumnsLayout=none,none,Krohnkite: Select Layout - Columns
 KrohnkiteDecrease=none,none,Krohnkite: Decrease
 KrohnkiteFloatAll=Meta+Shift+F,none,Krohnkite: Toggle Float All
-KrohnkiteFloatingLayout=none,none,Krohnkite: Floating Layout
+KrohnkiteFloatingLayout=none,none,Krohnkite: Select Layout - Floating
 KrohnkiteFocusDown=Meta+J,none,Krohnkite: Focus Down
 KrohnkiteFocusLeft=Meta+H,none,Krohnkite: Focus Left
 KrohnkiteFocusNext=none,none,Krohnkite: Focus Next
@@ -67,12 +68,13 @@ KrohnkiteFocusRight=none,none,Krohnkite: Focus Right
 KrohnkiteFocusUp=Meta+K,none,Krohnkite: Focus Up
 KrohnkiteGrowHeight=Meta+Ctrl+J,none,Krohnkite: Grow Height
 KrohnkiteIncrease=Meta+I,none,Krohnkite: Increase
+KrohnkiteLayoutChooser=none,none,Krohnkite: Layout Chooser
 KrohnkiteLowerSurfaceCapacity=none,none,Krohnkite: Lower Surface Capacity
-KrohnkiteMeta=none,none,Krohnkite: Meta Key
-KrohnkiteMonocleLayout=Meta+M,none,Krohnkite: Monocle Layout
+KrohnkiteMeta=none,none,Krohnkite: Alter Register
+KrohnkiteMonocleLayout=Meta+M,none,Krohnkite: Select Layout - Monocle
 KrohnkiteNextLayout=Meta+\\\\,none,Krohnkite: Next Layout
 KrohnkitePreviousLayout=Meta+|,none,Krohnkite: Previous Layout
-KrohnkiteQuarterLayout=none,none,Krohnkite: Quarter Layout
+KrohnkiteQuarterLayout=none,none,Krohnkite: Select Layout - Quarter
 KrohnkiteRaiseSurfaceCapacity=none,none,Krohnkite: Raise Surface Capacity
 KrohnkiteRotate=none,none,Krohnkite: Rotate
 KrohnkiteRotatePart=none,none,Krohnkite: Rotate Part
@@ -83,19 +85,19 @@ KrohnkiteShiftRight=Meta+Shift+L,none,Krohnkite: Move Right
 KrohnkiteShiftUp=Meta+Shift+K,none,Krohnkite: Move Up/Prev
 KrohnkiteShrinkHeight=Meta+Ctrl+K,none,Krohnkite: Shrink Height
 KrohnkiteShrinkWidth=Meta+Ctrl+H,none,Krohnkite: Shrink Width
-KrohnkiteSpiralLayout=none,none,Krohnkite: Spiral Layout
-KrohnkiteSpreadLayout=none,none,Krohnkite: Spread Layout
-KrohnkiteStackedLayout=none,none,Krohnkite: Stacked Layout
-KrohnkiteStairLayout=none,none,Krohnkite: Stair Layout
-KrohnkiteTileLayout=none,none,Krohnkite: Tile Layout
+KrohnkiteSpiralLayout=none,none,Krohnkite: Select Layout - Spiral
+KrohnkiteSpreadLayout=none,none,Krohnkite: Select Layout - Spread
+KrohnkiteStackedLayout=none,none,Krohnkite: Select Layout - Stacked
+KrohnkiteStairLayout=none,none,Krohnkite: Select Layout - Stair
+KrohnkiteTileLayout=none,none,Krohnkite: Select Layout - Tile
 KrohnkiteToggleFloat=Meta+F,none,Krohnkite: Toggle Float
-KrohnkiteTreeColumnLayout=none,none,Krohnkite: Three Column Layout
+KrohnkiteTreeColumnLayout=none,none,Krohnkite: Select Layout -  Three Column
 KrohnkitegrowWidth=Meta+Ctrl+L,none,Krohnkite: Grow Width
 KrohnkitetoggleDock=none,none,Krohnkite: Toggle Dock
 Move Tablet to Next LogicalOutput=none,none,Move the tablet to the next output
 Move Tablet to Next Output=none,none,Move the tablet to the next output
-MoveMouseToCenter=Meta+F6,Meta+F6,Move Mouse to Center
-MoveMouseToFocus=Meta+F5,Meta+F5,Move Mouse to Focus
+MoveMouseToCenter=Meta+F6,Meta+F6,Center Pointer in Screen
+MoveMouseToFocus=Meta+F5,Meta+F5,Center Pointer in Focused Window
 MoveZoomDown=none,none,Böyümüş sahəni aşağı hərəkət etdirmək
 MoveZoomLeft=none,none,Move Zoomed Area to Left
 MoveZoomRight=none,none,Move Zoomed Area to Right
@@ -154,6 +156,7 @@ Switch to Screen Below=none,none,Switch to Screen Below
 Switch to Screen to the Left=none,none,Switch to Screen to the Left
 Switch to Screen to the Right=none,none,Switch to Screen to the Right
 Toggle Night Color=none,none,Suspend/Resume Night Light
+Toggle Show Compositing=none,none,Toggle “Show Compositing” effect
 Toggle Window Raise/Lower=none,none,Pəncərəni endirmək/qaldərmaq
 Walk Through Windows=Alt+Tab\tMeta+Tab,Alt+Tab\tMeta+Tab,Pəncərələrdə İrəli Hərəkət
 Walk Through Windows (Reverse)=Alt+Shift+Tab\tMeta+Shift+Tab,Alt+Shift+Tab\tMeta+Shift+Tab,Pəncərələrdə Əksinə Hərəkət
@@ -252,6 +255,36 @@ view_actual_size=Meta+0,Meta+0,Zoom to Actual Size
 view_zoom_in=Meta++\tMeta+=,Meta++\tMeta+=,Zoom In
 view_zoom_out=Meta+-,Meta+-,Zoom Out
 
+[kwin][$InverseAction]
+Cycle Overview=Cycle Overview Opposite
+Decrease Opacity=Increase Opacity
+MoveZoomDown=MoveZoomUp
+MoveZoomRight=MoveZoomLeft
+Switch One Desktop Up=Switch One Desktop Down
+Switch One Desktop to the Right=Switch One Desktop to the Left
+Switch Window Right=Switch Window Left
+Switch Window Up=Switch Window Down
+Switch to Next Desktop=Switch to Previous Desktop
+Switch to Previous Screen=Switch to Next Screen
+Switch to Screen Above=Switch to Screen Below
+Switch to Screen to the Left=Switch to Screen to the Right
+Walk Through Windows (Reverse)=Walk Through Windows
+Walk Through Windows Alternative (Reverse)=Walk Through Windows Alternative
+Walk Through Windows of Current Application=Walk Through Windows of Current Application (Reverse)
+Walk Through Windows of Current Application Alternative (Reverse)=Walk Through Windows of Current Application Alternative
+Window Grow Horizontal=Window Shrink Horizontal
+Window Lower=Window Raise
+Window One Desktop Up=Window One Desktop Down
+Window One Desktop to the Right=Window One Desktop to the Left
+Window One Screen Down=Window One Screen Up
+Window One Screen to the Right=Window One Screen to the Left
+Window Pack Left=Window Pack Right
+Window Pack Up=Window Pack Down
+Window Shrink Vertical=Window Grow Vertical
+Window to Next Screen=Window to Previous Screen
+Window to Previous Desktop=Window to Next Desktop
+view_zoom_in=view_zoom_out
+
 [mediacontrol]
 _k_friendly_name=Media oynadıcı idarəetməsi
 mediavolumedown=none,none,Səsi azaltmaq
@@ -266,6 +299,11 @@ seekbackwardmedialong=none,none,Media playback seek backward 30s
 seekforwardmedia=Media Fast Forward,Media Fast Forward,Media playback seek forward 5s
 seekforwardmedialong=none,none,Media playback seek forward 30s
 stopmedia=Media Stop,Media Stop,Dayandırmaq
+
+[notion]
+06DBEDD70C386A85D32BE258A800471C-Ctrl+Shift+K=none,Ctrl+Shift+K,Notion shortcut: Ctrl+Shift+K
+CF596B38F805215E305AF151EA8B1770-Ctrl+Shift+J=none,Ctrl+Shift+J,Notion shortcut: Ctrl+Shift+J
+_k_friendly_name=Notion
 
 [org_kde_powerdevil]
 Decrease Keyboard Brightness=Keyboard Brightness Down,Keyboard Brightness Down,Klaviatura işıqlanmasını azaltmaq
@@ -287,28 +325,34 @@ powerProfile=Battery\tMeta+B,Battery\tMeta+B,Güc profilinə keçid
 Slideshow Wallpaper Next Image=none,none,Növbəti divar kağızı
 _k_friendly_name=plasmashell
 activate application launcher=Alt+F1,Meta\tAlt+F1,Tətbiq başladıcını aktiv etmək
-activate task manager entry 1=Meta+1,Meta+1,Tapşırıq Panelində 1 açmaq
-activate task manager entry 10=none,none,Tapşırıq Panelində 10 açmaq
-activate task manager entry 2=Meta+2,Meta+2,Tapşırıq Panelində 2 açmaq
-activate task manager entry 3=Meta+3,Meta+3,Tapşırıq Panelində 3 açmaq
-activate task manager entry 4=Meta+4,Meta+4,Tapşırıq Panelində 4 açmaq
-activate task manager entry 5=Meta+5,Meta+5,Tapşırıq Panelində 5 açmaq
-activate task manager entry 6=Meta+6,Meta+6,Tapşırıq Panelində 6 açmaq
-activate task manager entry 7=Meta+7,Meta+7,Tapşırıq Panelində 7 açmaq
-activate task manager entry 8=Meta+8,Meta+8,Tapşırıq Panelində 8 açmaq
-activate task manager entry 9=Meta+9,Meta+9,Tapşırıq Panelində 9 açmaq
+activate next task manager entry=Meta+Ctrl+PgDown,Meta+Ctrl+PgDown,Activate Next Task Manager Entry
+activate previous task manager entry=Meta+Ctrl+PgUp,Meta+Ctrl+PgUp,Activate Previous Task Manager Entry
+activate task manager entry 1=Meta+1,Meta+1,Activate Task Manager Entry 1
+activate task manager entry 10=none,none,Activate Task Manager Entry 10
+activate task manager entry 2=Meta+2,Meta+2,Activate Task Manager Entry 2
+activate task manager entry 3=Meta+3,Meta+3,Activate Task Manager Entry 3
+activate task manager entry 4=Meta+4,Meta+4,Activate Task Manager Entry 4
+activate task manager entry 5=Meta+5,Meta+5,Activate Task Manager Entry 5
+activate task manager entry 6=Meta+6,Meta+6,Activate Task Manager Entry 6
+activate task manager entry 7=Meta+7,Meta+7,Activate Task Manager Entry 7
+activate task manager entry 8=Meta+8,Meta+8,Activate Task Manager Entry 8
+activate task manager entry 9=Meta+9,Meta+9,Activate Task Manager Entry 9
+activate widget 131=none,none,Şəbəkə sürəti Vidjetin aktiv edilməsi
+activate widget 148=none,none,Rəqəmsal saat Vidjetin aktiv edilməsi
 activate widget 16=Meta+Shift+W,none,Hava məlumatı Vidjetin aktiv edilməsi
 activate widget 29=none,none,Activate Fuzzy Clock Widget
 activate widget 32=none,none,Activate System Monitor Widget
 activate widget 36=none,none,Activate Application Launcher Widget
 clear history=none,none,Clear Notification History
 clear-history=none,none,Mübadilə tarixçəsini təmizləyin
-clipboard_action=Meta+Ctrl+X,Meta+Ctrl+X,Avtomatik fəaliyyət açılan menyusu
+clipboard_action=none,none,Toggle Automatic Popping Up of Action Menu
 cycle-panels=Meta+Alt+P,Meta+Alt+P,Klaviatura fokusunu panellər arasında dəyişmək
 cycleNextAction=none,none,Tarixçənin növbəti elementi
 cyclePrevAction=none,none,Tarixçənin əvvəlki elementi
 edit_clipboard=none,none,Tərkiblərinə düzəliş edin...
 manage activities=Meta+Shift+Q,Meta+Q,Otaq dəyişdiricisi
+move active task to left=Meta+Ctrl+Shift+PgUp,Meta+Ctrl+Shift+PgUp,Move Active Task Manager Entry Backward
+move active task to right=Meta+Ctrl+Shift+PgDown,Meta+Ctrl+Shift+PgDown,Move Active Task Manager Entry Forward
 next activity=Meta+A,none,Sonrakı İş otağı
 previous activity=Meta+Shift+A,none,Əvvəlki İş otağı
 repeat_action=none,none,Fəaliyyəti cari mübadilə buferinə özünüz çağırın
@@ -318,6 +362,15 @@ show-on-mouse-pos=Meta+V,Meta+V,Kursorun altında mübadilə yaddaşı elementl�
 switch to next activity=none,none,Növbəti İş otağına Keçid
 switch to previous activity=none,none,Əvvəlki İş otağına Keçid
 toggle do not disturb=none,none,Narahat etməmək rejimini dəyişmək
+
+[services][camera-toggle.desktop]
+_launch=WebCam
+
+[services][net.local.dolphin.desktop]
+_launch=Meta+E
+
+[services][org.kde.dolphin.desktop]
+_launch=none
 
 [services][org.kde.kalk.desktop]
 _launch=Calculator
@@ -329,11 +382,11 @@ _launch=Meta+Return
 _launch=Meta\tSearch\tAlt+Space
 
 [services][org.kde.spectacle.desktop]
-CurrentMonitorScreenShot=none
-OpenWithoutScreenshot=none
+RecordRegion=Meta+R
+RecordWindow=Alt+Shift+R
 
 [services][systemsettings.desktop]
-_launch=\tTools
+_launch=Tools
 
 [slack]
 A5FE6D6B81B4729964A19E050E5C9B78-Ctrl+Shift+Space=Ctrl+Shift+Space,Ctrl+Shift+Space,Slack shortcut: Ctrl+Shift+Space

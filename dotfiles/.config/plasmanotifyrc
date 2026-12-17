@@ -1,7 +1,25 @@
+[Applications][ai.opencode.desktop]
+Seen=true
+
 [Applications][claude-desktop]
 Seen=true
 
+[Applications][com.anthropic.Claude]
+Seen=true
+
+[Applications][com.github.unrud.VideoDownloader]
+Seen=true
+
+[Applications][io.github.focustimerhq.FocusTimer]
+Seen=true
+
+[Applications][no.mifi.losslesscut]
+Seen=true
+
 [Applications][notion]
+Seen=true
+
+[Applications][org.coolercontrol.CoolerControl]
 Seen=true
 
 [Applications][org.qbittorrent.qBittorrent]

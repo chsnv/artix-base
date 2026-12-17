@@ -1,7 +1,14 @@
 #!/bin/sh -e
 #
 # artix-base — Phase 1: configuration inside the new root (via artix-chroot).
-# Copyright (c) 2025 Cosqun Hesenov.  MIT licensed (see LICENSE).
+# Copyright (c) 2022 Maxwell Anderson (artix-installer, github.com/Zaechus/artix-installer)
+# Copyright (c) 2025-2026 Cosqun Hesenov
+#
+# This program is free software: you can redistribute it and/or modify it
+# under the terms of the GNU General Public License as published by the Free
+# Software Foundation, either version 3 of the License, or (at your option)
+# any later version. See LICENSES/GPL-3.0.txt.
+# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Env: INIT P2 FS CRYPT CRYPTPASS TZ HOST ROOTPASS LANGCODE KEYMAP USERNAME USERPASS
 
@@ -50,15 +57,11 @@ if [ "$USERNAME" ]; then
 fi
 
 # --- core services (NetworkManager needs dbus) ---
-if [ "$INIT" = openrc ]; then
-	rc-update add dbus default
-	rc-update add NetworkManager default
-	rc-update add sshd default
-elif [ "$INIT" = dinit ]; then
-	ln -sf /etc/dinit.d/dbus /etc/dinit.d/boot.d/
-	ln -sf /etc/dinit.d/NetworkManager /etc/dinit.d/boot.d/
-	ln -sf /etc/dinit.d/sshd /etc/dinit.d/boot.d/
-fi
+rc-update add dbus default
+rc-update add NetworkManager default
+rc-update add sshd default
+# a swapfile lives on a mounted subvolume: swap must wait for localmount
+sed -i 's/^#[[:space:]]*\(rc_need="localmount"\)/\1/' /etc/conf.d/swap
 
 # --- initramfs ---
 if [ "$FS" = btrfs ]; then

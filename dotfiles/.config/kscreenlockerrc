@@ -1,9 +1,13 @@
 [Daemon]
 Autolock=false
+LockOnResume=false
 Timeout=0
 
 [Greeter]
 WallpaperPlugin=org.kde.potd
+
+[Greeter][Wallpaper][Librepixel.Wallpaper.Dinamic][General]
+model=/home/chsnv/.local/share/plasma/wallpapers/Librepixel.Wallpaper.Dinamic/contents/ui/BigSur/1.jpg,/home/chsnv/.local/share/plasma/wallpapers/Librepixel.Wallpaper.Dinamic/contents/ui/BigSur/2.jpg,/home/chsnv/.local/share/plasma/wallpapers/Librepixel.Wallpaper.Dinamic/contents/ui/BigSur/3.jpg,/home/chsnv/.local/share/plasma/wallpapers/Librepixel.Wallpaper.Dinamic/contents/ui/BigSur/4.jpg
 
 [Greeter][Wallpaper][org.kde.image][General]
 Image=file:///home/chsnv/Pictures/bing3:1920:2160.jpg

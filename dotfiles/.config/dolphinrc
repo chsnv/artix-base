@@ -1,9 +1,15 @@
+[ExtractDialog]
+1920x1200 screen: Height=600
+1920x1200 screen: Width=1280
+
 [General]
+DoubleClickViewAction=none
+QuickLookActivation=Space
 Version=202
 ViewPropsTimestamp=2025,12,4,17,55,5.725
 
 [IconsMode]
-PreviewSize=128
+PreviewSize=144
 
 [KFileDialog Settings]
 Places Icons Auto-resize=false
@@ -12,5 +18,5 @@ Places Icons Static Size=22
 [MainWindow]
 MenuBar=Disabled
 
-[Notification Messages]
-ConfirmOpenManyFolders=false
+[PreviewSettings]
+Plugins=appimagethumbnail,audiothumbnail,comicbookthumbnail,cursorthumbnail,directorythumbnail,djvuthumbnail,ebookthumbnail,exrthumbnail,imagethumbnail,jpegthumbnail,kraorathumbnail,opendocumentthumbnail,svgthumbnail,windowsexethumbnail,windowsimagethumbnail,mltpreview,fontthumbnail,glycin-heif,glycin-image-rs,glycin-jxl,glycin-svg,gsf-office,ffmpegthumbnailer-audio,ffmpegthumbnailer

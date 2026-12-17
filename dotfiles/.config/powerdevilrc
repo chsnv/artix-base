@@ -18,6 +18,9 @@ TurnOffDisplayWhenIdle=false
 AutoSuspendAction=0
 AutoSuspendIdleTimeoutSec=420
 
+[BatteryManagement]
+BatteryLowLevel=20
+
 [Inhibitions]
 BlockedInhibitions=firefox-esr:video-playing,org.kde.elisa:Playing music
 

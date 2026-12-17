@@ -1,0 +1,28 @@
+[Annotations]
+annotationToolType=3
+highlighterStrokeColor=0,0,0
+rectangleStrokeColor=170,0,0
+textFont=Adwaita Mono,16,-1,0,400,0,0,0,0,0,0,0,0,0,0,1,,0,0
+textFontColor=255,255,255
+
+[General]
+ocrLanguages=afr
+rememberSelectionRect=Never
+
+[GuiConfig]
+captureMode=4
+includePointer=true
+
+[ImageSave]
+imageCompressionQuality=100
+preferredImageFormat=JPEG
+translatedScreenshotsFolder=Screenshots
+
+[VideoSave]
+lastVideoSaveAsLocation=
+preferredVideoFormat=2
+translatedScreencastsFolder=Screencasts
+
+[ViewerWindow]
+1920x1200 screen: Height=570
+1920x1200 screen: Width=933

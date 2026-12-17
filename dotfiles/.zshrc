@@ -71,13 +71,11 @@ ZSH_THEME="intheloop"
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
 plugins=(git)
-
 source $ZSH/oh-my-zsh.sh
 alias code="vscodium"
 alias battery="upower -i $(upower -e | grep BAT)"
+alias rdp="xfreerdp3 /v:PRIVATE_IP /u:Cosqun /p: /sec:rdp /cert:ignore /f /sound"
 pfetch
-export DONTFORGET_SECRET_KEY=REDACTED
-export SSHPASS=REDACTED
 #alias yay='yay -Syyu --ignore 3utools-bin,thonny,zen-browser-bin,zoom'
 #export LC_ALL=C
 #export LANG=C
@@ -113,6 +111,9 @@ export SSHPASS=REDACTED
 source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 export PATH="$HOME/.local/bin:$PATH"
+
+# /tmp is mounted noexec on this machine; Bun-based tools (opencode) need an exec-allowed TMPDIR
+
 
 # local, untracked secrets
 [ -f ~/.zshrc.local ] && . ~/.zshrc.local

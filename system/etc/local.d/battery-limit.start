@@ -1,0 +1,5 @@
+#!/bin/sh
+f=/sys/devices/platform/huawei-wmi/charge_control_thresholds
+modprobe huawei_wmi
+for i in 1 2 3 4 5; do [ -w "$f" ] && break; sleep 1; done
+echo "70 80" > "$f"
