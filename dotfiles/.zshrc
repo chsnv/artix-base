@@ -112,8 +112,5 @@ source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 export PATH="$HOME/.local/bin:$PATH"
 
-# /tmp is mounted noexec on this machine; Bun-based tools (opencode) need an exec-allowed TMPDIR
-
-
 # local, untracked secrets
 [ -f ~/.zshrc.local ] && . ~/.zshrc.local
