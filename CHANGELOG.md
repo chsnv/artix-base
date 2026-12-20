@@ -4,6 +4,12 @@ All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 entries are grouped by date, newest first.
 
+## 2026-12-20
+
+### Removed
+- `opencode-desktop` from `packages/kde.txt`, and the leftover opencode entries
+  in the captured `.zshrc` and `plasmanotifyrc` (the app is no longer installed).
+
 ## 2026-12-17
 
 ### Added

@@ -152,7 +152,6 @@ ocean-sound-theme
 oxygen
 oxygen-sounds
 openbsd-netcat
-opencode-desktop
 pacman-contrib
 pax-utils
 pavucontrol
