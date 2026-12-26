@@ -112,5 +112,21 @@ source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 export PATH="$HOME/.local/bin:$PATH"
 
+# Full upgrades (`yay`, `yay -Syu`) also take linux-zen from Arch [extra] when it
+# is newer than the installed one; [galaxy] comes first in pacman.conf and lags.
+yay() {
+  command yay "$@" || return
+  case "${1:-}" in ''|-Syu|-Syyu|-Su) ;; *) return 0 ;; esac
+  (( $# <= 1 )) || return 0
+  local new cur
+  new=$(pacman -Sl extra | awk '$2 == "linux-zen" { print $3 }')
+  cur=$(pacman -Q linux-zen 2>/dev/null | awk '{ print $2 }')
+  [[ -n $new && -n $cur ]] || return 0
+  if (( $(vercmp "$new" "$cur") > 0 )); then
+    print -P "%F{cyan}::%f linux-zen: $cur -> $new (extra)"
+    command yay -S extra/linux-zen extra/linux-zen-headers
+  fi
+}
+
 # local, untracked secrets
 [ -f ~/.zshrc.local ] && . ~/.zshrc.local
