@@ -4,6 +4,13 @@ All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 entries are grouped by date, newest first.
 
+## 2026-12-26
+
+### Added
+- `yay` wrapper in `dotfiles/.zshrc`: after a full upgrade (`yay`, `yay -Syu`)
+  it also installs `linux-zen` and its headers from Arch `[extra]` when that
+  version is newer than the installed one, since `[galaxy]` lags behind.
+
 ## 2026-12-20
 
 ### Removed
